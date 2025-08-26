@@ -9,4 +9,37 @@
     <color name="search">#009688</color>   <!-- Teal -->
     <color name="menu">#E91E63</color>     <!-- Pink -->
     <color name="teal_700">#FF018786</color>
+
+    <!-- Brand -->
+    <color name="power_red_50">#FFF0F1</color>
+    <color name="power_red_100">#FFD9DB</color>
+    <color name="power_red_200">#FFB3B7</color>
+    <color name="power_red_300">#FF8A8F</color>
+    <color name="power_red_400">#FF5C62</color>
+    <color name="power_red_500">#F13A41</color>
+    <color name="power_red_600">#D91E28</color>
+    <color name="power_red_700">#B9151E</color>
+    <color name="power_red_800">#961017</color>
+    <color name="power_red_900">#5A0A0D</color>
+    <color name="power_red_950">#300507</color>
+
+    <!-- Material-like role mapping -->
+    <color name="colorPrimary">@color/power_red_600</color>
+    <color name="colorOnPrimary">#FFFFFFFF</color>
+    <color name="colorPrimaryContainer">@color/power_red_100</color>
+    <color name="colorOnPrimaryContainer">@color/power_red_900</color>
+
+    <color name="colorSecondary">#6B1B20</color> <!-- deep oxblood -->
+    <color name="colorOnSecondary">#FFFFFFFF</color>
+    <color name="colorSecondaryContainer">@color/power_red_100</color>
+    <color name="colorOnSecondaryContainer">@color/power_red_900</color>
+
+    <color name="colorTertiary">#FF6A3D</color> <!-- warm accent for charts/CTA -->
+    <color name="colorOnTertiary">#FFFFFFFF</color>
+
+    <color name="colorBackground">#FFFBFE</color>
+    <color name="colorSurface">#FFFBFE</color>
+    <color name="colorOnSurface">#1C1B1F</color>
+    <color name="colorSurfaceVariant">#EEE9EA</color>
+    <color name="colorOnSurfaceVariant">#49454F</color>
 </resources>
