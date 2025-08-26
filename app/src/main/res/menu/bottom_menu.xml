@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dash"
+        android:icon="@drawable/dashboard_36"
+        android:title="Dash" />
+    <item
+        android:id="@+id/nav_stats"
+        android:icon="@drawable/stats_36"
+        android:title="Stats" />
+    <item
+        android:id="@+id/nav_add"
+        android:icon="@drawable/add_36"
+        android:title="Add" />
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/search_36"
+        android:title="Search" />
+    <item
+        android:id="@+id/nav_menu"
+        android:icon="@drawable/menu_burger_36"
+        android:title="Menu" />
+
+</menu>
