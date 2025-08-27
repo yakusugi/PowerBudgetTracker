@@ -25,7 +25,6 @@ public class BudgetTrackerUserRepository {
 
     public void login(BudgetTrackerUserDto budgetTrackerUserDto, LoginCallback callback) {
         ioExecutor.execute(() -> {
-            // Wrap callback to ensure results return on main thread (safe for UI)
             userDao.login(budgetTrackerUserDto, new LoginCallback() {
                 @Override
                 public void onSuccess() {
@@ -34,11 +33,12 @@ public class BudgetTrackerUserRepository {
 
                 @Override
                 public void onFailure(String errorMessage) {
-
+                    mainHandler.post(() -> callback.onFailure(errorMessage)); // ← add this
                 }
             });
         });
     }
+
 
     // Optional: call when you’re done with the repo (e.g., ViewModel.onCleared)
     public void shutdown() {

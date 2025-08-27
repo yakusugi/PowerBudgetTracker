@@ -79,7 +79,7 @@ public class LoginActivity extends AppCompatActivity {
                         editor.apply();
 
                         // Navigate to another activity if needed
-                        intent = new Intent(view.getContext(), LoginActivity.class);
+                        intent = new Intent(view.getContext(), MainContainerActivity.class);
                         startActivity(intent);
 //                        replaceFragment(new MyqlDashboardFragment());
                     }

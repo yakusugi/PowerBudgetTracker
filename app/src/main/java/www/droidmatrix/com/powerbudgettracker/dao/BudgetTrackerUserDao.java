@@ -85,12 +85,19 @@ public class BudgetTrackerUserDao {
                         @Override
                         public void onErrorResponse(VolleyError error) {
                             String errorMessage = "Unable to send data: " + error.toString();
-                            if (error.getCause() != null) {
+                            if (error.networkResponse != null) {
+                                errorMessage += " HTTP " + error.networkResponse.statusCode;
+                                try {
+                                    String body = new String(error.networkResponse.data, "UTF-8");
+                                    errorMessage += " Body: " + body;
+                                } catch (Exception ignore) {}
+                            } else if (error.getCause() != null) {
                                 errorMessage += " Cause: " + error.getCause().toString();
                             }
                             Log.e("VolleyError", errorMessage);
                             callback.onFailure(errorMessage);
                         }
+
                     }) {
                 @Override
                 protected Map<String, String> getParams() throws AuthFailureError {
