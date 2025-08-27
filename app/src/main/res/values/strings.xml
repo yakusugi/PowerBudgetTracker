@@ -4,4 +4,6 @@
     <string name="hint_password">Password</string>
     <string name="account">Don\'t you have a user? <font color="#5b39c6"><b><u><i>Create profile</i></u></b></font> </string>
     <string name="forgot_password"><u>I forgot password</u></string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
