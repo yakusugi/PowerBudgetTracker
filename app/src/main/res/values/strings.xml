@@ -6,4 +6,53 @@
     <string name="forgot_password"><u>I forgot password</u></string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="spending_type_items">
+        <item>app</item>
+        <item>apparel</item>
+        <item>bank</item>
+        <item>bicycle</item>
+        <item>book</item>
+        <item>cellphone bill</item>
+        <item>communication</item>
+        <item>dinner</item>
+        <item>domain</item>
+        <item>drinks</item>
+        <item>drugs</item>
+        <item>dvd</item>
+        <item>ebook</item>
+        <item>e-learning</item>
+        <item>e-ticket</item>
+        <item>finance</item>
+        <item>fitness</item>
+        <item>food</item>
+        <item>gadget</item>
+        <item>game</item>
+        <item>groceries</item>
+        <item>health</item>
+        <item>home</item>
+        <item>lifeline</item>
+        <item>lunch</item>
+        <item>medical</item>
+        <item>merch</item>
+        <item>plastic bag</item>
+        <item>public transportation</item>
+        <item>server</item>
+        <item>snack</item>
+        <item>social</item>
+        <item>tax</item>
+        <item>toy</item>
+        <item>transportation fee</item>
+        <item>unknown</item>
+        <item>utensils</item>
+    </string-array>
+
+    <!--  currency items  -->
+    <string-array name="currency_items">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>SGD</item>
+    </string-array>
+
 </resources>

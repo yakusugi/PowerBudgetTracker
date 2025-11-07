@@ -65,7 +65,7 @@
                 >
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_date_name"
+                    android:id="@+id/add_date_name"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:focusable="false"
@@ -85,7 +85,7 @@
                 app:startIconDrawable="@drawable/shop_36">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_store_name"
+                    android:id="@+id/add_store_name"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Store name"
@@ -104,7 +104,7 @@
                 app:startIconDrawable="@drawable/product_36">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_product_name"
+                    android:id="@+id/add_product_name"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Product name"
@@ -125,7 +125,7 @@
                 android:clickable="true">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_product_type"
+                    android:id="@+id/add_product_type"
                     android:layout_width="match_parent"
                     android:layout_height="61dp"
                     android:focusable="false"
@@ -146,7 +146,7 @@
                 >
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_vat_rate"
+                    android:id="@+id/add_vat_rate"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="VAT rate"
@@ -173,7 +173,7 @@
                 tools:ignore="SpeakableTextPresentCheck" />
 
             <RadioGroup
-                android:id="@+id/mysql_add_radio_group"
+                android:id="@+id/add_radio_group"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:orientation="horizontal"
@@ -209,7 +209,7 @@
                 app:startIconDrawable="@drawable/tax_36">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_price"
+                    android:id="@+id/add_price"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Price"
@@ -230,7 +230,7 @@
                 >
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_note_name"
+                    android:id="@+id/add_note_name"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Note"
@@ -251,7 +251,7 @@
                 android:clickable="true">
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_currency_code"
+                    android:id="@+id/add_currency_code"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Currency"
@@ -271,7 +271,7 @@
                 >
 
                 <com.google.android.material.textfield.TextInputEditText
-                    android:id="@+id/mysql_add_quantity"
+                    android:id="@+id/add_quantity"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="Quantity"
@@ -312,7 +312,7 @@
 
                 <!-- Add -->
                 <ImageButton
-                    android:id="@+id/mysql_add_btn"
+                    android:id="@+id/add_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:background="@android:color/transparent"
@@ -323,7 +323,7 @@
 
                 <!-- Delete -->
                 <ImageButton
-                    android:id="@+id/mysql_delete_btn"
+                    android:id="@+id/delete_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:background="@android:color/transparent"
@@ -334,7 +334,7 @@
 
                 <!-- Update -->
                 <ImageButton
-                    android:id="@+id/mysql_update_btn"
+                    android:id="@+id/update_btn"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:background="@android:color/transparent"
